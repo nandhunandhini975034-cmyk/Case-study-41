@@ -1,0 +1,6 @@
+class Safe {
+    public static void main(String[] args){
+        try{ System.out.print(10/0); }
+        catch(Exception e){ System.out.print("Error"); }
+    }
+}
